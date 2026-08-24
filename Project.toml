@@ -1,0 +1,4 @@
+name = "quantitative-portfolio-risk-engine-julia-risk-simulator-v2026-b60"
+version = "0.1.0"
+[deps]
+Genie = "c43e70cb-584f-5783-ab8a-49339e8020a6"
